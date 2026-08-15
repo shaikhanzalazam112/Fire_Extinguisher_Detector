@@ -76,13 +76,24 @@ Our physical model represents a Fire Brigade Building with a miniature fire-resp
 
 The model was designed to demonstrate how a fire detection system can provide an automated response after detecting a flame.
 
+🎥 Project Demonstration
+
+A video demonstration of the working prototype has been shared on LinkedIn.
+
+The demonstration shows the working of the fire detection system, including flame detection, buzzer activation, and water-pump operation.
+
+▶️ Watch the Project Demonstration
+
+LinkedIn:
+Watch the Project Demo on LinkedIn: https://www.linkedin.com/posts/anzal-azam-shaikh-241698383_throwback-academicproject-electronics-activity-7478807714694000640-buc5?utm_source=share&utm_medium=member_desktop&rcm=ACoAAF6biFEB5Ze2o_FKU6dAGCDVQO-Ukkn8EjU
+
+
 📚 Documentation
 
 The complete project documentation will be added to the repository, including:
 
 📑 Project Report
 📊 PowerPoint Presentation
-📝 Project Brief & Requirements
 🎥 Project Demonstration
 
 A demonstration video of the working model is included in this project repository.
@@ -101,7 +112,6 @@ Nadia Shaikh
 Aswah
 Ahmed Hassan
 🎙️ Voice-over
-
 Ahmed Hassan
 
 👨‍🏫 Supervisor
